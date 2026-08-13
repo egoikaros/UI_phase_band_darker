@@ -1,0 +1,22 @@
+# Python cache
+**/__pycache__/**
+**/*.pyc
+**/*.pyo
+
+# VS Code
+.vscode/
+
+# Logs
+**/logs/**
+*.log
+
+# Audio
+**/*.wav
+**/*.mp3
+
+# Data
+**/*.csv
+**/*.json
+
+# Temp
+*.tmp
